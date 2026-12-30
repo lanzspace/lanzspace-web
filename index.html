@@ -43,7 +43,9 @@ header {
     letter-spacing: 2px;
 }
 
-.logo span {
+.logo span,
+.hero h1 span,
+.section-title span {
     color: #ff303b;
 }
 
@@ -98,10 +100,6 @@ nav a:hover {
     margin-bottom: 22px;
 }
 
-.hero h1 span {
-    color: #ff303b;
-}
-
 .hero p {
     color: #bbb;
     max-width: 620px;
@@ -153,16 +151,14 @@ section {
     margin-bottom: 12px;
 }
 
-.section-title span {
-    color: #ff303b;
-}
-
 .subtitle {
     color: #999;
     margin-bottom: 35px;
 }
 
-.about {
+.about,
+.compatibility,
+.contact {
     background: #101015;
 }
 
@@ -203,10 +199,6 @@ section {
 .feature p {
     color: #999;
     font-size: 14px;
-}
-
-.compatibility {
-    background: #101015;
 }
 
 .android-list {
@@ -260,10 +252,6 @@ section {
 .disclaimer p {
     margin: 0;
     font-size: 14px;
-}
-
-.contact {
-    background: #101015;
 }
 
 .contact-grid {
@@ -345,7 +333,6 @@ footer strong {
     <nav>
         <a href="#about">Tentang</a>
         <a href="#features">Fitur</a>
-        <a href="#download">Download</a>
         <a href="#contact">Admin</a>
     </nav>
 </header>
@@ -366,11 +353,6 @@ footer strong {
     </p>
 
     <div class="buttons">
-        <a class="btn btn-primary"
-           href="https://github.com/lanzspace/lanzspace-web/releases/latest/download/app-debug.apk">
-           ↓ Download APK
-        </a>
-
         <a class="btn btn-outline" href="#about">
             Pelajari LANZSPACE
         </a>
@@ -443,7 +425,9 @@ footer strong {
 
 <!-- COMPATIBILITY -->
 <section class="compatibility">
-    <h2 class="section-title">Kompatibilitas <span>Android</span></h2>
+    <h2 class="section-title">
+        Kompatibilitas <span>Android</span>
+    </h2>
 
     <p class="subtitle">
         LANZSPACE ditujukan untuk perangkat Android
@@ -462,8 +446,52 @@ footer strong {
     </div>
 </section>
 
-<!-- DOWNLOAD -->
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <h2 class="section-title">
+        Hubungi <span>Admin</span>
+    </h2>
+
+    <p class="subtitle">
+        Ikuti informasi terbaru dan perkembangan LANZSPACE.
+    </p>
+
+    <div class="contact-grid">
+
+        <div class="contact-card">
+            <h3>📢 WhatsApp Channel</h3>
+
+            <p>
+                Ikuti saluran WhatsApp untuk mendapatkan
+                informasi terbaru LANZSPACE.
+            </p>
+
+            <a href="https://whatsapp.com/channel/0029Vb9ergVC1FuE9PDrQ50X"
+               target="_blank" rel="noopener">
+                Kunjungi Saluran →
+            </a>
+        </div>
+
+        <div class="contact-card">
+            <h3>🎵 TikTok Admin</h3>
+
+            <p>
+                Ikuti akun TikTok admin untuk melihat
+                informasi dan konten LANZSPACE.
+            </p>
+
+            <a href="https://www.tiktok.com/@lana.slebew123"
+               target="_blank" rel="noopener">
+                Kunjungi TikTok →
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- DOWNLOAD PALING BAWAH -->
 <section class="download" id="download">
+
     <h2 class="section-title">
         Download <span>LANZSPACE</span>
     </h2>
@@ -475,11 +503,12 @@ footer strong {
 
     <a class="btn btn-primary"
        href="https://github.com/lanzspace/lanzspace-web/releases/latest/download/app-debug.apk">
-       ↓ DOWNLOAD APK SEKARANG
+       ↓ DOWNLOAD LANZSPACE SEKARANG
     </a>
 
     <div class="disclaimer">
         <h3>⚠ Disclaimer / Pemberitahuan</h3>
+
         <p>
             Untuk keamanan pengguna, aplikasi LANZSPACE
             hanya didistribusikan melalui website resmi
@@ -490,55 +519,7 @@ footer strong {
             aplikasi yang telah dimodifikasi.
         </p>
     </div>
-</section>
 
-<!-- CONTACT -->
-<section class="contact" id="contact">
-    <h2 class="section-title">Hubungi <span>Admin</span></h2>
-
-    <p class="subtitle">
-        Ikuti informasi terbaru dan perkembangan LANZSPACE.
-    </p>
-
-    <div class="contact-grid">
-
-        <div class="contact-card">
-            <h3>📢 WhatsApp Channel</h3>
-            <p>
-                Ikuti saluran WhatsApp untuk mendapatkan
-                informasi terbaru LANZSPACE.
-            </p>
-            <a href="https://whatsapp.com/channel/0029Vb9ergVC1FuE9PDrQ50X"
-               target="_blank" rel="noopener">
-               Kunjungi Saluran →
-            </a>
-        </div>
-
-        <div class="contact-card">
-            <h3>🎵 TikTok Admin</h3>
-            <p>
-                Ikuti akun TikTok admin untuk melihat
-                informasi dan konten LANZSPACE.
-            </p>
-            <a href="https://www.tiktok.com/@lana.slebew123"
-               target="_blank" rel="noopener">
-               Kunjungi TikTok →
-            </a>
-        </div>
-
-        <div class="contact-card">
-            <h3>❤️ Sociabuzz</h3>
-            <p>
-                Dukung pengembangan LANZSPACE melalui
-                halaman dukungan resmi admin.
-            </p>
-            <a href="LINK_SOCIABUZZ_ADMIN"
-               target="_blank" rel="noopener">
-               Dukung Admin →
-            </a>
-        </div>
-
-    </div>
 </section>
 
 <footer>
@@ -546,6 +527,7 @@ footer strong {
         © 2026 <strong>LANZSPACE</strong>.
         All Rights Reserved.
     </p>
+
     <p>Your Ultimate Game Companion.</p>
     <p>Official LANZSPACE Website</p>
 </footer>
